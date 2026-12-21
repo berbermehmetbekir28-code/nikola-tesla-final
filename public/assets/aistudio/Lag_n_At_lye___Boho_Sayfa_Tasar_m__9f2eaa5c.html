@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lagün Atölye – Sade Boho Sayfa Tasarımı</title>
+<meta name="claude:search" content="Boho Blue, Old Olive ve Lost Lagoon renkleriyle hazırlanmış sade bir web sayfası tasarımı. Tek yazı tipi (Fraunces) kullanır; hero, renk paleti, yazı tipi örneği, üç özellik kartı ve iletişim bölümü içerir. Doğal, sakin, boho bir görünümü vardır. Landing page ve stil rehberi olarak da düşünülebilir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --boho-blue:#7195B5;
+  --old-olive:#6E6E3C;
+  --lost-lagoon:#2E7C7F;
+  --bg:#F6F1E6;
+  --surface:#FFFBF2;
+  --ink:#22302F;
+  --muted:#55625F;
+  --line:#DDD5C2;
+  --tint-blue:#DCE7F0;
+  --on-accent:#FFFFFF;
+  --font:"Fraunces",Georgia,"Times New Roman",serif;
+  --r:20px;
+  --s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:72px;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#172221;--surface:#1F2D2C;--ink:#F1EBDD;--muted:#B5BEB8;--line:#34473F;
+    --tint-blue:#25394A;--boho-blue:#8FB0CC;--old-olive:#A3A365;--lost-lagoon:#4FA8AA;
+    --on-accent:#14201F;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#172221;--surface:#1F2D2C;--ink:#F1EBDD;--muted:#B5BEB8;--line:#34473F;
+  --tint-blue:#25394A;--boho-blue:#8FB0CC;--old-olive:#A3A365;--lost-lagoon:#4FA8AA;
+  --on-accent:#14201F;color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:18px;line-height:1.65}
+.wrap{max-width:1040px;margin:0 auto;padding:0 var(--s3)}
+header{display:flex;justify-content:space-between;align-items:center;padding:var(--s3) 0}
+.logo{font-weight:700;font-size:22px;letter-spacing:.2px;display:flex;align-items:center;gap:10px}
+.logo i{width:22px;height:22px;border-radius:50% 50% 50% 4px;background:var(--lost-lagoon);display:inline-block}
+nav{display:flex;gap:var(--s3);flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:16px}
+nav a:hover,nav a:focus-visible{color:var(--lost-lagoon);text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--s4);align-items:center;padding:var(--s5) 0}
+.eyebrow{color:var(--old-olive);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:var(--s2) 0;font-weight:600}
+h1 em{font-style:italic;color:var(--lost-lagoon);font-weight:400}
+.lead{color:var(--muted);max-width:46ch;margin:0 0 var(--s3)}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font:600 16px var(--font);text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn-primary{background:var(--lost-lagoon);color:var(--on-accent)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{border-color:var(--old-olive);color:var(--ink);margin-left:var(--s1)}
+.btn-ghost:hover{background:var(--old-olive);color:var(--on-accent)}
+.btn:focus-visible{outline:3px solid var(--boho-blue);outline-offset:3px}
+.art{aspect-ratio:4/5;border-radius:200px 200px var(--r) var(--r);background:var(--tint-blue);position:relative;overflow:hidden}
+.art::before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:var(--boho-blue);left:15%;top:14%;opacity:.9}
+.art::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-8%;height:46%;background:var(--old-olive);border-radius:60% 60% 0 0/100% 100% 0 0}
+.art span{position:absolute;left:0;right:0;bottom:18%;height:16%;background:var(--lost-lagoon);z-index:1;border-radius:50% 50% 0 0/100% 100% 0 0}
+section{padding:var(--s5) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);margin:0 0 var(--s2);font-weight:600}
+.sub{color:var(--muted);margin:0 0 var(--s4);max-width:52ch}
+.palette{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2)}
+.sw{border-radius:var(--r);overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.sw div{height:140px}
+.sw p{margin:0;padding:var(--s2);font-size:15px;line-height:1.4}
+.sw b{display:block;font-size:18px}
+.type{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);align-items:start}
+.type .big{font-size:96px;line-height:1;color:var(--lost-lagoon);font-weight:600}
+.type dl{margin:0;display:grid;gap:var(--s1)}
+.type dt{color:var(--old-olive);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.type dd{margin:0 0 var(--s2)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s3)}
+.card .dot{width:44px;height:44px;border-radius:50%;margin-bottom:var(--s2)}
+.card h3{margin:0 0 var(--s1);font-size:22px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.cta{background:var(--lost-lagoon);color:var(--on-accent);border-radius:var(--r);padding:var(--s5) var(--s4);text-align:center;margin-bottom:var(--s5)}
+.cta h2{margin-bottom:var(--s2)}
+.cta p{margin:0 auto var(--s3);max-width:44ch}
+.cta .btn{background:var(--bg);color:var(--ink)}
+footer{padding:var(--s4) 0;color:var(--muted);font-size:15px;text-align:center;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  .hero,.type{grid-template-columns:1fr}
+  .palette,.cards{grid-template-columns:1fr}
+  .art{max-width:360px}
+  .type .big{font-size:72px}
+  .btn-ghost{margin:var(--s1) 0 0}
+  .cta{padding:var(--s4) var(--s3)}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><i></i>Lagün Atölye</div>
+    <nav aria-label="Ana menü">
+      <a href="#renkler">Renkler</a>
+      <a href="#yazi">Yazı tipi</a>
+      <a href="#ozellikler">Hizmetler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Doğal · Sakin · El yapımı</div>
+        <h1>Sade bir dünya, <em>sakin</em> renkler.</h1>
+        <p class="lead">Mavinin huzurunu, zeytinin toprağını ve lagünün derinliğini bir araya getiren, rahat okunan ve nefes alan bir sayfa tasarımı.</p>
+        <a class="btn btn-primary" href="#iletisim">Bizimle tanışın</a>
+        <a class="btn btn-ghost" href="#renkler">Paleti gör</a>
+      </div>
+      <div class="art" role="img" aria-label="Boho tarzı soyut manzara illüstrasyonu"><span></span></div>
+    </div>
+
+    <section id="renkler">
+      <h2>Renk paleti</h2>
+      <p class="sub">Üç ana renk, sıcak bir krem zeminle dengelenir. Metinler koyu yeşilimsi mürekkep tonundadır.</p>
+      <div class="palette">
+        <div class="sw"><div style="background:var(--boho-blue)"></div><p><b>Boho Blue</b>#7195B5 · Yumuşak vurgular, arka plan alanları</p></div>
+        <div class="sw"><div style="background:var(--old-olive)"></div><p><b>Old Olive</b>#6E6E3C · Başlık üstü etiketler, çerçeveler</p></div>
+        <div class="sw"><div style="background:var(--lost-lagoon)"></div><p><b>Lost Lagoon</b>#2E7C7F · Ana düğmeler, bağlantılar</p></div>
+      </div>
+    </section>
+
+    <section id="yazi">
+      <h2>Yazı tipi</h2>
+      <p class="sub">Tüm sayfada tek bir yazı tipi kullanılır; hiyerarşi kalınlık ve boyutla kurulur.</p>
+      <div class="type">
+        <div class="big">Aa</div>
+        <dl>
+          <dt>Aile</dt><dd>Fraunces (yedek: Georgia)</dd>
+          <dt>Başlık</dt><dd>600 kalınlık · 40–64 px · satır aralığı 1.1</dd>
+          <dt>Gövde</dt><dd>400 kalınlık · 18 px · satır aralığı 1.65</dd>
+          <dt>Vurgu</dt><dd><em>İtalik</em> ve Lost Lagoon rengi</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="ozellikler">
+      <h2>Hizmetler</h2>
+      <p class="sub">Her kart aynı yapıyı kullanır: bir renk noktası, kısa bir başlık ve tek cümlelik açıklama.</p>
+      <div class="cards">
+        <article class="card"><div class="dot" style="background:var(--boho-blue)"></div><h3>Tasarım</h3><p>Markanıza özel, sade ve akılda kalan görsel kimlik.</p></article>
+        <article class="card"><div class="dot" style="background:var(--old-olive)"></div><h3>Üretim</h3><p>Doğal malzemelerle, küçük seriler hâlinde el işçiliği.</p></article>
+        <article class="card"><div class="dot" style="background:var(--lost-lagoon)"></div><h3>Danışmanlık</h3><p>Mekânınız için renk ve doku önerileri.</p></article>
+      </div>
+    </section>
+
+    <section id="iletisim" style="border-top:none;padding-bottom:0">
+      <div class="cta">
+        <h2>Birlikte sakin bir şey yapalım</h2>
+        <p>Projenizi kısaca anlatın, size birkaç gün içinde dönelim.</p>
+        <a class="btn" href="mailto:merhaba@example.com">Mesaj gönderin</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Lagün Atölye · Boho Blue · Old Olive · Lost Lagoon</footer>
+</div>
+</body>
+</html>

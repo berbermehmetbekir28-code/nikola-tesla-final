@@ -1,0 +1,6 @@
+{
+  "name": "Geleceği Aydınlatan Dahi: Nikola Tesla",
+  "description": "Nikola Tesla'nın hayatı, en önemli buluşları, dönüm noktaları ve kaynakçası — sade boho tasarım diliyle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
